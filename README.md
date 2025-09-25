@@ -1,1 +1,1 @@
-# campus-safety-app-monorepo
+Project overview and instructions
